@@ -62,29 +62,16 @@ a {
 }
 
 .brand {
-    gap: 11px;
+    gap: 0;
 }
 
-.brand-mark {
-    display: grid;
-    width: 40px;
-    height: 40px;
-    place-items: center;
+.brand-logo {
+    display: block;
+    width: 66px;
+    height: 66px;
     border-radius: 50%;
-    background: var(--green);
-    color: #fff8e9;
-    font-family: "Playfair Display", Georgia, serif;
-    font-size: 15px;
-    font-weight: 700;
-}
-
-.brand-name {
-    font-size: 15px;
-    letter-spacing: -0.3px;
-}
-
-.brand-name strong {
-    font-weight: 700;
+    background: white;
+    object-fit: cover;
 }
 
 .nav-links {
@@ -239,144 +226,17 @@ h1 span {
 
 .hero-art {
     position: relative;
-    min-height: 390px;
-    display: grid;
-    place-items: center;
+    aspect-ratio: 16 / 10;
     overflow: hidden;
-    border-radius: 48% 48% 5px 5px;
+    border-radius: 8px;
     background: #e9e3ce;
-    isolation: isolate;
 }
 
-.hero-art::before,
-.hero-art::after {
-    position: absolute;
-    z-index: -1;
-    border: 1px solid rgba(47, 87, 60, 0.12);
-    border-radius: 50%;
-    content: "";
-}
-
-.hero-art::before {
-    width: 340px;
-    height: 340px;
-}
-
-.hero-art::after {
-    width: 275px;
-    height: 275px;
-}
-
-.art-sun {
-    position: absolute;
-    top: 39px;
-    right: 68px;
-    width: 55px;
-    height: 55px;
-    border-radius: 50%;
-    background: #e7a65b;
-    opacity: 0.72;
-}
-
-.plate-shadow,
-.plate {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 253px;
-    height: 253px;
-    border-radius: 50%;
-    transform: translate(-50%, -40%) rotate(-12deg);
-}
-
-.plate-shadow {
-    margin: 13px 0 0 12px;
-    background: rgba(48, 57, 43, 0.19);
-    filter: blur(14px);
-}
-
-.plate {
-    display: grid;
-    border: 13px solid #fffdf7;
-    background:
-        radial-gradient(circle at 50% 50%, #faf6ea 0 67%, #e8e1cf 68% 100%);
-    box-shadow: 0 15px 36px rgba(37, 48, 35, 0.13);
-}
-
-.plate > div {
-    position: absolute;
-    display: grid;
-    place-items: center;
-    filter: drop-shadow(0 3px 2px rgba(40, 35, 22, 0.12));
-}
-
-.rice {
-    top: 33px;
-    left: 36px;
-    font-size: 56px;
-}
-
-.greens {
-    top: 40px;
-    right: 28px;
-    font-size: 44px;
-    transform: rotate(12deg);
-}
-
-.chili {
-    right: 39px;
-    bottom: 40px;
-    font-size: 37px;
-}
-
-.chicken {
-    bottom: 25px;
-    left: 26px;
-    font-size: 72px;
-    transform: rotate(-24deg);
-}
-
-.cucumber {
-    top: 110px;
-    right: 8px;
-    font-size: 27px;
-    transform: rotate(55deg);
-}
-
-.art-label {
-    position: absolute;
-    z-index: 1;
-    top: 55px;
-    left: 18px;
-    padding: 11px 15px;
-    border: 1px solid rgba(34, 59, 45, 0.08);
-    border-radius: 4px;
-    background: var(--paper);
-    box-shadow: 0 8px 20px rgba(34, 59, 45, 0.08);
-    color: var(--green);
-    font-size: 11px;
-    font-weight: 700;
-}
-
-.art-label span {
-    margin-right: 5px;
-}
-
-.sparkle {
-    position: absolute;
-    color: var(--orange);
-}
-
-.sparkle-one {
-    top: 129px;
-    right: 39px;
-    font-size: 24px;
-}
-
-.sparkle-two {
-    bottom: 43px;
-    left: 44px;
-    font-size: 21px;
+.hero-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .menu-section {
@@ -432,19 +292,20 @@ h2 {
 
 .menu-visual {
     position: relative;
-    min-height: 160px;
-    display: grid;
-    place-items: center;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
 }
 
-.menu-visual > span:first-child {
-    font-size: 68px;
-    filter: drop-shadow(0 6px 6px rgba(32, 36, 24, 0.13));
+.menu-photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     transition: transform 180ms ease;
 }
 
-.menu-card:hover .menu-visual > span:first-child {
-    transform: scale(1.07) rotate(-4deg);
+.menu-card:hover .menu-photo {
+    transform: scale(1.04);
 }
 
 .visual-chicken {
@@ -628,11 +489,6 @@ h2 {
     gap: 20px;
 }
 
-.footer-brand .brand-mark {
-    background: #f3ead4;
-    color: var(--green-dark);
-}
-
 .footer-inner p,
 .footer-inner > a:last-child {
     margin-bottom: 0;
@@ -661,56 +517,6 @@ h2 {
         padding-block: 52px;
     }
 
-    .hero-art {
-        min-height: 330px;
-    }
-
-    .plate-shadow,
-    .plate {
-        width: 216px;
-        height: 216px;
-    }
-
-    .plate {
-        border-width: 11px;
-    }
-
-    .rice {
-        top: 24px;
-        left: 29px;
-        font-size: 48px;
-    }
-
-    .greens {
-        top: 32px;
-        right: 22px;
-        font-size: 37px;
-    }
-
-    .chili {
-        right: 30px;
-        bottom: 34px;
-        font-size: 32px;
-    }
-
-    .chicken {
-        bottom: 20px;
-        left: 21px;
-        font-size: 62px;
-    }
-
-    .cucumber {
-        top: 90px;
-        font-size: 23px;
-    }
-
-    .art-label {
-        top: 42px;
-        left: 11px;
-        padding: 9px 10px;
-        font-size: 9px;
-    }
-
     .menu-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -729,13 +535,9 @@ h2 {
         height: 70px;
     }
 
-    .brand-mark {
-        width: 36px;
-        height: 36px;
-    }
-
-    .brand-name {
-        font-size: 13px;
+    .brand-logo {
+        width: 54px;
+        height: 54px;
     }
 
     .nav-links {
@@ -770,9 +572,9 @@ h2 {
     }
 
     .hero-art {
-        min-height: 305px;
         width: 100%;
-        border-radius: 45% 45% 5px 5px;
+        aspect-ratio: 16 / 10;
+        border-radius: 6px;
     }
 
     .section-heading {
@@ -789,14 +591,6 @@ h2 {
 
     .menu-grid {
         gap: 11px;
-    }
-
-    .menu-visual {
-        min-height: 125px;
-    }
-
-    .menu-visual > span:first-child {
-        font-size: 57px;
     }
 
     .menu-info {
